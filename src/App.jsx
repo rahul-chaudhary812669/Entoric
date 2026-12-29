@@ -7,6 +7,9 @@ import Navbar from "./components/Navbar.jsx";
 import Products from "./components/Product.jsx";
 import ProductDetails from "./pages/ProductDetails.jsx";
 import ScrollToTop from "./components/ScrollToTop.jsx";
+import ProductCategories from "./components/ProductCategories.jsx";
+import BestSellingProducts from "./components/BestSellingProducts.jsx";
+import ProductCategoryPage from "./pages/ProductCategoryPage.jsx";
 
 
 
@@ -22,18 +25,21 @@ function App() {
       <>
       <Home/>
       <About/>
-      <Products/>
+      <ProductCategories/>
+      <BestSellingProducts/>
       <Contact/> 
       </>
   }   />
      
      <Route path="/about" element={ <>
       <About/>
-      <Products/>
+      <ProductCategories/>
+      <BestSellingProducts/>
       <Contact/> 
      </> }/>
     <Route path="/products" element={ <Products/> } />
     <Route path="/products/:categorySlug/:productSlug" element={ <ProductDetails/> } /> 
+    <Route path="/products/:categorySlug" element={ <ProductCategoryPage/> } />
     <Route path="/contact" element={ <Contact/> } />
   
   </Routes>

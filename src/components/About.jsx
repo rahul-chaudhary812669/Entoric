@@ -112,29 +112,7 @@ const About = () => {
           </div>
 
         </div>
-
-        {/* BOTTOM VALUES */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-28 pt-12 border-t border-white/10">
-
-          <div className="about-value">
-            <span className="about-value-number">01</span>
-            <h3>Quality First</h3>
-            <p>Committed to dependable solar and electrical solutions.</p>
-          </div>
-
-          <div className="about-value">
-            <span className="about-value-number">02</span>
-            <h3>Innovation Driven</h3>
-            <p>Supporting the evolving needs of renewable energy.</p>
-          </div>
-
-          <div className="about-value">
-            <span className="about-value-number">03</span>
-            <h3>Growing Together</h3>
-            <p>Building lasting relationships with our business partners.</p>
-          </div>
-
-        </div>
+ 
 
       </div>
     </section>
