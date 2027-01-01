@@ -42,7 +42,7 @@ const categories = [
 
 const ProductCategories = () => {
   return (
-    <section className="bg-[#001D2B] py-16 md:py-20">
+    <section id="products" className="bg-[#001D2B] py-16 md:py-20">
       <div className="mx-auto max-w-[1400px] px-5 lg:px-10">
 
         {/* Section Heading */}

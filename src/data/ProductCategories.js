@@ -274,174 +274,81 @@ Entoric Energy provides four-core copper cable solutions for commercial, industr
     image: "/images/products/solar-earthing-kits.webp",
 
     products: [
-      createProduct(
-        "CB 4G Earthing Rod 14 mm x 1 meter",
-        "cb-4g-earthing-rod-14mm-1m",
-        "14 mm, 1-meter earthing rod for grounding installations.",
-        `The CB 4G Earthing Rod is designed for electrical grounding applications. This variant has a 14 mm diameter and a 1-meter length.`,
-        `The CB 4G Earthing Rod is a grounding component intended for suitable electrical earthing installations.
+      
 
-Its 14 mm diameter and 1-meter length provide a specific physical configuration for projects designed around these dimensions.
+     createProduct(
+  "CB Earthing Rod",
+  "cb-earthing-rod",
+  "Copper bonded earthing rods designed for efficient grounding and long-lasting corrosion resistance.",
+  "Explore high-quality Copper Bonded Earthing Rods designed to provide reliable electrical grounding. Their durable copper coating and strong steel core ensure effective conductivity, mechanical strength and resistance to corrosion.",
+  "Our Copper Bonded Earthing Rods are engineered for dependable earthing applications across residential, commercial, industrial and solar installations. Featuring a strong steel core with an electrolytically deposited copper layer, they provide excellent mechanical strength, electrical conductivity and long-term performance in different soil conditions.",
+  [
+    { label: "Rod Material", value: "High Tensile Steel Core" },
+    { label: "Coating Material", value: "Electrolytic Copper" },
+    { label: "Copper Thickness", value: "250 Microns (typical)" },
+    { label: "Rod Diameter", value: "14.2mm / 17.2mm" },
+    { label: "Available Length", value: "1.2m / 1.5m / 2.4m / 3m" },
+    { label: "Copper Purity", value: "99.9% (typical)" },
+    { label: "Connection Type", value: "Threaded / Coupled" },
+    { label: "Application", value: "Electrical & Solar Earthing" },
+  ]
+),
 
-The rod forms part of an earthing arrangement that helps establish an electrical connection with the ground. Its performance depends on the complete grounding design, soil conditions, installation depth and connection method.
+     createProduct(
+  "CB Lightning Arresters",
+  "cb-lightning-arresters",
+  "Copper bonded lightning protection components designed for effective lightning current dissipation.",
+  "Discover durable Copper Bonded Lightning Arresters designed for lightning protection systems. They help provide a conductive path for lightning current towards the grounding network, supporting the protection of buildings and electrical installations.",
+  "Our Copper Bonded Lightning Arresters are designed for reliable lightning protection applications. Manufactured using conductive copper bonded components, they support effective electrical continuity and integration with suitable down conductors and earthing systems. They are suitable for commercial buildings, industrial facilities and solar installations.",
+  [
+    { label: "Material", value: "Copper Bonded Steel" },
+    { label: "Copper Thickness", value: "250 Microns (typical)" },
+    { label: "Available Length", value: "1m / 1.5m / 2m (model dependent)" },
+    { label: "Construction", value: "Copper Bonded Conductive Body" },
+    { label: "Mounting Type", value: "Roof / Structure Mounting" },
+    { label: "Connection", value: "Compatible Clamping System" },
+    { label: "Application", value: "Building & Solar Lightning Protection" },
+    { label: "Standard", value: "IEC 62305 (system design reference)" },
+  ]
+),
 
-It can be evaluated for compatible residential, commercial and industrial earthing applications.
+     createProduct(
+  "Chemical Bags",
+  "chemical-bags",
+  "Earthing enhancement compounds designed to improve soil conductivity and grounding performance.",
+  "Explore high-quality earthing chemical compounds designed to improve the conductivity of surrounding soil and support stable grounding performance. Suitable for electrical earthing pits, industrial installations and solar power projects.",
+  "Our Earthing Chemical Compounds are formulated to help reduce soil resistivity and improve the performance of earthing systems. Designed for use around earthing electrodes, these compounds support effective grounding and help maintain stable electrical contact with the surrounding soil. Product composition and performance depend on the selected formulation.",
+  [
+    { label: "Product Type", value: "Earthing Enhancement Compound" },
+    { label: "Available Packing", value: "25kg / 50kg Bags (typical)" },
+    { label: "Composition", value: "Bentonite / Graphite / Conductive Minerals (model dependent)" },
+    { label: "Application", value: "Earthing Pits & Grounding Systems" },
+    { label: "Function", value: "Soil Resistivity Reduction" },
+    { label: "Installation", value: "Around Earthing Electrode" },
+    { label: "Usage", value: "Residential / Commercial / Industrial" },
+    { label: "Maintenance", value: "As per Product Formulation" },
+  ]
+),
+    
 
-Proper installation and verification of earth resistance are important for maintaining an effective grounding system.`,
-        [
-  { name: "Rod Type", value: "CB 4G Earthing Rod" },
-  { name: "Rod Diameter", value: "14 mm" },
-  { name: "Rod Length", value: "1 Meter" },
-  { name: "Core Material", value: "As per manufacturer construction" },
-  { name: "Surface Coating", value: "As per supplied rod specification" },
-  { name: "Application", value: "Electrical and solar system earthing" }
-]
-      ),
-
-      createProduct(
-        "CB 4G Earthing Rod 14 mm x 2 meter",
-        "cb-4g-earthing-rod-14mm-2m",
-        "14 mm, 2-meter earthing rod for grounding installations.",
-        `The CB 4G Earthing Rod provides a grounding component for suitable electrical earthing installations. This version features a 14 mm diameter and a 2-meter length.`,
-        `The 14 mm x 2-meter CB 4G Earthing Rod is designed for compatible grounding system installations.
-
-Its extended length provides a different installation configuration compared with shorter earthing rod variants. The rod can be incorporated into suitable grounding arrangements depending on soil conditions and project requirements.
-
-Material composition, surface protection and connection compatibility should be checked against the manufacturer's technical information.
-
-The rod is intended to support the grounding network as part of a properly designed electrical safety system.
-
-Correct installation and earth resistance testing are essential for evaluating grounding effectiveness.`,
-        [
-  { name: "Rod Type", value: "CB 4G Earthing Rod" },
-  { name: "Rod Diameter", value: "14 mm" },
-  { name: "Rod Length", value: "2 Meter" },
-  { name: "Core Material", value: "As per manufacturer construction" },
-  { name: "Surface Coating", value: "As per supplied rod specification" },
-  { name: "Application", value: "Electrical and solar system earthing" }
-]
-      ),
-
-      createProduct(
-        "CB 4G Earthing Rod 17 mm x 1 meter",
-        "cb-4g-earthing-rod-17mm-1m",
-        "17 mm, 1-meter earthing rod for electrical grounding.",
-        `This CB 4G Earthing Rod is designed for grounding applications and features a 17 mm diameter with a 1-meter length.`,
-        `The CB 4G Earthing Rod with a 17 mm diameter and 1-meter length is intended for suitable electrical grounding systems.
-
-Its dimensions make it an option for projects requiring a larger rod diameter while maintaining a compact installation length.
-
-The rod can be integrated into a compatible earthing arrangement to establish a connection with the grounding network.
-
-Its material, coating and mechanical characteristics should be verified according to the product datasheet and site conditions.
-
-Proper installation and testing help ensure that the complete earthing system meets the required electrical safety criteria.`,
-        [
-  { name: "Rod Type", value: "CB 4G Earthing Rod" },
-  { name: "Rod Diameter", value: "17 mm" },
-  { name: "Rod Length", value: "1 Meter" },
-  { name: "Core Material", value: "As per manufacturer construction" },
-  { name: "Surface Coating", value: "As per supplied rod specification" },
-  { name: "Application", value: "Electrical and solar system earthing" }
-]
-      ),
-
-      createProduct(
-        "CB 4G Earthing Rod 17 mm x 2 meter",
-        "cb-4g-earthing-rod-17mm-2m",
-        "17 mm, 2-meter earthing rod for grounding systems.",
-        `The 17 mm x 2-meter CB 4G Earthing Rod is intended for suitable electrical grounding systems.`,
-        `This CB 4G Earthing Rod combines a 17 mm diameter with a 2-meter length for compatible electrical grounding applications.
-
-Its dimensions provide a specific option for earthing projects that require this rod configuration. It can form part of a larger grounding arrangement designed according to site conditions and electrical safety requirements.
-
-The rod's material composition, protective coating and connection arrangement should be selected based on the manufacturer's specifications.
-
-For dependable operation, the grounding system should be installed by qualified personnel and tested after installation.
-
-This helps verify the effectiveness of the complete earthing arrangement rather than relying on the rod dimensions alone.`,
-       [
-  { name: "Rod Type", value: "CB 4G Earthing Rod" },
-  { name: "Rod Diameter", value: "17 mm" },
-  { name: "Rod Length", value: "2 Meter" },
-  { name: "Core Material", value: "As per manufacturer construction" },
-  { name: "Surface Coating", value: "As per supplied rod specification" },
-  { name: "Application", value: "Electrical and solar system earthing" }
-]
-      ),
-
-      createProduct(
-        "CB 5 Spike with Nylon Base LA 14 mm x 1 meter",
-        "cb-5-spike-nylon-base-la-14mm-1m",
-        "Earthing spike with nylon base for suitable grounding applications.",
-        `The CB 5 Spike with Nylon Base is an earthing component designed for suitable grounding and lightning protection installations. This variant has a 14 mm diameter and a 1-meter length.`,
-        `The CB 5 Spike with Nylon Base is designed as a component for compatible earthing and lightning protection arrangements.
-
-Its 14 mm diameter and 1-meter length provide a defined physical configuration for suitable installation requirements.
-
-The nylon base forms part of the product assembly and supports the intended mounting arrangement. Compatibility with the complete lightning protection or earthing system should be confirmed before installation.
-
-The material, mechanical strength and electrical connection characteristics should be verified using the manufacturer's documentation.
-
-Correct placement, secure connections and testing are important for maintaining the effectiveness of the complete protection system.`,
-       [
-  { name: "Product Type", value: "CB 5 Spike with Nylon Base LA" },
-  { name: "Rod Diameter", value: "14 mm" },
-  { name: "Rod Length", value: "1 Meter" },
-  { name: "Spike Configuration", value: "5 Spike Design" },
-  { name: "Base Material", value: "Nylon" },
-  { name: "Application", value: "Lightning arrester earthing installation" }
-]
-      ),
-
-      createProduct(
-        "PVC Earthing PIT Cover",
-        "pvc-earthing-pit-cover",
-        "PVC cover for earthing pit access and protection.",
-        `The PVC Earthing PIT Cover is designed to cover and protect an earthing inspection pit while allowing access for inspection and maintenance.`,
-        `The PVC Earthing PIT Cover is an accessory used in electrical grounding installations to cover an earthing inspection chamber.
-
-It provides a protective covering for the inspection pit while allowing authorized personnel to access the grounding connection when required.
-
-PVC construction is commonly used for electrical installation accessories because of its insulating properties and resistance to moisture under suitable operating conditions.
-
-The cover helps keep the inspection area organized and provides a defined access point for periodic maintenance and inspection.
-
-Its dimensions, load-bearing capacity and compatibility with the earthing chamber should be confirmed before installation.`,
-       [
-  { name: "Product Material", value: "PVC" },
-  { name: "Product Type", value: "Earthing Inspection Pit Cover" },
-  { name: "Shape", value: "As per supplied model" },
-  { name: "Dimensions", value: "As per selected model" },
-  { name: "Installation", value: "Ground-level earthing pit" },
-  { name: "Application", value: "Protection and access to earthing connections" }
-]
-      ),
-
-      createProduct(
-        "BFC Earthing Chemical Bag",
-        "bfc-earthing-chemical-bag",
-        "Earthing chemical product for suitable grounding applications.",
-        `The BFC Earthing Chemical Bag is intended for use in compatible earthing installations. It forms part of an earthing system setup and should be applied according to the manufacturer's instructions.`,
-        `The BFC Earthing Chemical Bag is a product intended for compatible grounding installations.
-
-Earthing enhancement compounds are used in certain grounding system designs to improve the surrounding soil conditions and support a suitable electrical connection with the earth.
-
-The exact composition, quantity, application method and environmental requirements must be determined from the manufacturer's product documentation.
-
-Correct preparation and installation are important to maintain the intended performance and avoid unsuitable use.
-
-The product should always be applied according to the recommended installation procedure and applicable environmental and electrical safety requirements.`,
-        [
-  { name: "Product Type", value: "BFC Earthing Compound" },
-  { name: "Form", value: "Chemical / conductive earthing compound" },
-  { name: "Packaging", value: "Bag packaging" },
-  { name: "Net Weight", value: "As printed on the product pack" },
-  { name: "Application", value: "Earthing electrode backfill" },
-  { name: "Usage", value: "As per manufacturer installation instructions" }
-]
-      ),
-    ],
+    createProduct(
+  "Pit Cover",
+  "pit-cover",
+  "Durable earthing pit covers designed for safe access and protection of grounding connections.",
+  "Explore sturdy Earthing Pit Covers designed to protect earthing electrodes and connection points from external damage. They provide convenient inspection access and help maintain the accessibility of grounding systems.",
+  "Our Earthing Pit Covers are designed to provide a protective enclosure for earthing inspection chambers. Manufactured in durable materials, they help protect earthing connections from environmental exposure and physical damage while allowing convenient access for inspection, testing and maintenance. Available in different materials and dimensions to suit installation requirements.",
+  [
+    { label: "Material", value: "FRP / PVC / Concrete (model dependent)" },
+    { label: "Available Sizes", value: "250 × 250mm / 300 × 300mm (typical)" },
+    { label: "Shape", value: "Square / Round" },
+    { label: "Construction", value: "Heavy-Duty Protective Cover" },
+    { label: "Colour", value: "Black / Green (model dependent)" },
+    { label: "Application", value: "Earthing Inspection Chambers" },
+    { label: "Features", value: "Weather & Corrosion Resistance" },
+    { label: "Installation", value: "Ground-Level Earthing Pits" },
+  ]
+),
+],
   },
 
   // 3. DISTRIBUTION BOXES
@@ -977,227 +884,84 @@ Before selecting this model, verify the PV input limits, maximum charging curren
     image: "/images/products/solar-switch-gears.webp",
 
     products: [
-      createProduct(
-        "AC MCB (2 Pole & 4 Pole)",
-        "ac-mcb-2-pole-4-pole",
-        "AC miniature circuit breakers for electrical protection.",
-        `AC MCBs are protective switching devices used in suitable AC electrical distribution systems. Available in 2-pole and 4-pole configurations, they provide circuit protection according to their verified ratings.`,
-        `AC Miniature Circuit Breakers are designed to protect suitable electrical circuits against overcurrent conditions.
+      
+        createProduct(
+  "MCBs",
+  "mcbs",
+  "Compact circuit breakers for dependable overload and short-circuit protection.",
+  "Explore reliable Miniature Circuit Breakers designed to protect electrical circuits against overloads and short circuits. Suitable for residential, commercial and industrial electrical installations.",
+  "Our MCBs provide dependable protection for electrical circuits through automatic interruption of excessive current. Designed for reliable switching, quick fault response and convenient reset operation, they help protect wiring and connected equipment.",
+  [
+    { label: "Rated Current", value: "6A – 63A" },
+    { label: "Rated Voltage", value: "230V / 415V AC" },
+    { label: "Number of Poles", value: "1P, 2P, 3P, 4P" },
+    { label: "Breaking Capacity", value: "6kA (typical)" },
+    { label: "Tripping Characteristics", value: "B, C, D Curves" },
+    { label: "Rated Frequency", value: "50/60 Hz" },
+  ]
+),
+        
+     
 
-They can interrupt electrical current when an overload or short-circuit condition occurs within their specified operating limits.
+      
+        createProduct(
+  "MCCBs",
+  "mccbs",
+  "Heavy-duty circuit breakers for reliable protection of power distribution systems.",
+  "Discover robust Moulded Case Circuit Breakers designed for higher-current electrical applications. They provide dependable overload and short-circuit protection for commercial and industrial installations.",
+  "Our MCCBs are engineered for demanding electrical distribution applications. Featuring robust construction, reliable switching and advanced protection capabilities, they help safeguard electrical panels, machinery and power distribution networks.",
+  [
+    { label: "Rated Current", value: "16A – 1600A (model dependent)" },
+    { label: "Rated Voltage", value: "Up to 415V AC (typical)" },
+    { label: "Rated Insulation Voltage", value: "Up to 690V AC" },
+    { label: "Number of Poles", value: "2P, 3P, 4P" },
+    { label: "Breaking Capacity", value: "Model dependent, typically 25–50kA" },
+    { label: "Tripping Mechanism", value: "Thermal-Magnetic / Electronic" },
+    { label: "Rated Frequency", value: "50/60 Hz" },
+    { label: "Standard", value: "IEC 60947-2" },
+  ]
+),
+     
 
-The 2-pole and 4-pole configurations provide different switching arrangements for compatible AC electrical systems.
-
-AC MCBs are commonly used in distribution boards and electrical protection assemblies for residential, commercial and industrial installations.
-
-Selection should consider rated current, rated voltage, breaking capacity, trip characteristics and the number of poles required for the installation.`,
-       [
-  { name: "Product Type", value: "AC Miniature Circuit Breaker (MCB)" },
-  { name: "Pole Configuration", value: "2 Pole / 4 Pole" },
-  { name: "Rated Current", value: "As per selected MCB rating" },
-  { name: "Rated Voltage", value: "As per manufacturer rating" },
-  { name: "Tripping Curve", value: "B / C / D, as selected" },
-  { name: "Breaking Capacity", value: "As marked on the product" }
-]
-      ),
-
-      createProduct(
-        "DC MCB (2 Pole)",
-        "dc-mcb-2-pole",
-        "Two-pole DC miniature circuit breaker for DC protection.",
-        `The DC MCB is designed for suitable DC electrical circuits, including compatible solar installations. Its two-pole configuration supports switching and circuit protection.`,
-        `The DC Miniature Circuit Breaker is designed for protection and switching in compatible direct-current electrical systems.
-
-Its two-pole configuration provides switching across the required DC conductors according to the circuit design.
-
-DC circuit protection requires devices specifically rated for direct-current operation because DC interruption characteristics differ from AC applications.
-
-These breakers can be considered for suitable solar PV and other DC electrical installations where their ratings match the system requirements.
-
-The rated voltage, current, breaking capacity and polarity or connection requirements must be checked before installation.`,
-        [
-  { name: "Product Type", value: "DC Miniature Circuit Breaker (MCB)" },
-  { name: "Pole Configuration", value: "2 Pole" },
-  { name: "Rated Current", value: "As per selected MCB rating" },
-  { name: "Rated DC Voltage", value: "As marked on the product" },
-  { name: "Breaking Capacity", value: "As per manufacturer datasheet" },
-  { name: "Application", value: "DC circuits and solar PV protection" }
-]
-      ),
-
-      createProduct(
-        "AC MCCB",
-        "ac-mccb",
-        "Moulded case circuit breaker for AC power distribution.",
-        `AC MCCBs are protective switching devices used in suitable AC power distribution applications. They provide circuit protection and isolation according to the selected model's rated electrical characteristics.`,
-        `AC Moulded Case Circuit Breakers are designed for electrical protection in distribution systems requiring suitable current ratings and interruption capabilities.
-
-They help protect electrical circuits against overload and short-circuit conditions within their specified operating limits.
-
-MCCBs are used in a range of commercial and industrial distribution arrangements where higher current protection or adjustable protection characteristics may be required.
-
-Different models can offer different frame sizes, rated currents and trip configurations.
-
-The correct MCCB should be selected according to the system voltage, load current, short-circuit level, trip settings and installation requirements.`,
-        [
-  { name: "Product Type", value: "AC Moulded Case Circuit Breaker (MCCB)" },
-  { name: "Number of Poles", value: "As per selected model" },
-  { name: "Rated Current", value: "As per selected MCCB rating" },
-  { name: "Rated Operational Voltage", value: "As per manufacturer datasheet" },
-  { name: "Breaking Capacity", value: "As marked on the product" },
-  { name: "Trip Unit", value: "Thermal-magnetic / electronic, as selected" }
-]
-      ),
-
-      createProduct(
-        "AC SPD 2 Pole",
-        "ac-spd-2-pole",
-        "Two-pole AC surge protection device.",
-        `The AC SPD 2 Pole is designed to help protect compatible AC electrical systems against transient voltage surges.`,
-        `The AC Surge Protection Device is designed to help protect connected electrical equipment against transient overvoltage conditions.
-
-Voltage surges can occur due to lightning-related disturbances and switching events within electrical networks.
-
-The 2-pole configuration is intended for compatible AC electrical arrangements requiring this protective connection design.
-
-An appropriately selected SPD can help limit transient voltage levels and reduce the risk of damage to connected equipment.
-
-Important selection parameters include maximum continuous operating voltage, nominal discharge current, maximum discharge current, protection level and SPD type.
-
-The device should be installed according to the electrical system design and manufacturer instructions.`,
-       [
-  { name: "Product Type", value: "AC Surge Protection Device (SPD)" },
-  { name: "Pole Configuration", value: "2 Pole" },
-  { name: "SPD Class", value: "Type 1 / Type 2, as selected" },
-  { name: "Maximum Continuous Operating Voltage", value: "As marked on the SPD" },
-  { name: "Nominal Discharge Current", value: "As per manufacturer datasheet" },
-  { name: "Protection Mode", value: "As per SPD configuration" }
-]
-      ),
-
-      createProduct(
-        "AC SPD 4 Pole",
-        "ac-spd-4-pole",
-        "Four-pole AC surge protection device for suitable installations.",
-        `The AC SPD 4 Pole is intended for surge protection in compatible AC electrical distribution systems. It provides a four-pole configuration for installations requiring this arrangement.`,
-        `The AC SPD 4 Pole is a surge protection device designed for compatible AC electrical distribution systems.
-
-It helps protect connected equipment from transient voltage surges caused by lightning-related disturbances and switching operations.
-
-The four-pole configuration is suitable for electrical arrangements that require protection across the corresponding conductors.
-
-Its performance depends on the correct selection of operating voltage, discharge current rating, protection level and SPD type.
-
-The device should be selected according to the electrical system configuration and installed using the manufacturer's recommended connection and protection arrangements.
-
-Periodic inspection of the SPD status indicator, where provided, helps identify when replacement may be required.`,
-        [
-  { name: "Product Type", value: "AC Surge Protection Device (SPD)" },
-  { name: "Pole Configuration", value: "4 Pole" },
-  { name: "SPD Class", value: "Type 1 / Type 2, as selected" },
-  { name: "Maximum Continuous Operating Voltage", value: "As marked on the SPD" },
-  { name: "Nominal Discharge Current", value: "As per manufacturer datasheet" },
-  { name: "Protection Mode", value: "As per SPD configuration" }
-],
-      ),
-
-      createProduct(
-        "DC SPD 600V",
-        "dc-spd-600v",
-        "600V DC surge protection device for compatible solar systems.",
-        `The DC SPD 600V is designed for suitable DC electrical systems, including compatible photovoltaic installations. It helps protect connected equipment against transient voltage surges.`,
-        `The DC SPD 600V is intended to protect compatible DC electrical equipment against transient overvoltage conditions.
-
-Solar photovoltaic systems can be exposed to voltage surges caused by lightning-related events and electrical switching disturbances.
-
-This surge protection device is designed for DC applications with a compatible system voltage up to the rating specified by the manufacturer.
-
-Its selection should consider maximum continuous operating voltage, discharge current capacity, protection level and the electrical configuration of the PV system.
-
-Correct installation and coordination with the complete electrical protection arrangement are essential for dependable surge protection.`,
-        [
-  { name: "Product Type", value: "DC Surge Protection Device (SPD)" },
-  { name: "Maximum DC Voltage", value: "600 V DC" },
-  { name: "SPD Class", value: "Type 2, if specified on product" },
-  { name: "Maximum Discharge Current", value: "As per manufacturer datasheet" },
-  { name: "Protection Level", value: "As per manufacturer datasheet" },
-  { name: "Application", value: "Solar PV DC surge protection" }
-]
-      ),
-
-      createProduct(
-        "DC SPD 1000V",
-        "dc-spd-1000v",
-        "1000V DC surge protection device for compatible PV installations.",
-        `The DC SPD 1000V is intended for compatible high-voltage DC applications such as suitable solar photovoltaic systems. It helps protect connected equipment against transient voltage surges.`,
-        `The DC SPD 1000V is designed for surge protection in compatible high-voltage DC electrical systems.
-
-Photovoltaic installations can experience transient overvoltage conditions that may affect solar modules, inverters and other connected equipment.
-
-This device is intended for systems with a DC operating voltage within the manufacturer's specified limits.
-
-Its electrical characteristics, including maximum continuous operating voltage, discharge current and voltage protection level, should be matched with the solar system design.
-
-Correct coordination with other protective devices and installation according to the manufacturer's instructions are important for effective operation.`,
-       [
-  { name: "Product Type", value: "DC Surge Protection Device (SPD)" },
-  { name: "Maximum DC Voltage", value: "1000 V DC" },
-  { name: "SPD Class", value: "Type 2, if specified on product" },
-  { name: "Maximum Discharge Current", value: "As per manufacturer datasheet" },
-  { name: "Protection Level", value: "As per manufacturer datasheet" },
-  { name: "Application", value: "Solar PV DC surge protection" }
-]
-      ),
-
-      createProduct(
-        "DC FUSE Link",
-        "dc-fuse-link",
-        "DC fuse link for suitable circuit protection applications.",
-        `DC Fuse Links are protective components designed to interrupt excessive current in compatible DC electrical circuits. The correct fuse rating and type must be selected according to the system requirements.`,
-        `DC Fuse Links are designed to provide overcurrent protection in compatible direct-current electrical circuits.
-
-They operate by interrupting the circuit when current exceeds the specified operating limits, helping protect connected equipment and wiring against excessive current conditions.
-
-In solar installations, suitable DC fuse links may be used in compatible PV string protection arrangements.
-
-The correct fuse type and rating should be selected according to the system voltage, expected current, short-circuit conditions and manufacturer recommendations.
-
-Using a fuse specifically rated for the intended DC application is important for reliable circuit protection.`,
-        [
-  { name: "Product Type", value: "DC Fuse Link" },
-  { name: "Rated Current", value: "As per selected fuse rating" },
-  { name: "Rated DC Voltage", value: "As marked on the fuse" },
-  { name: "Fuse Size", value: "As per selected model" },
-  { name: "Breaking Capacity", value: "As per manufacturer datasheet" },
-  { name: "Application", value: "Overcurrent protection in DC circuits" }
-]
-      ),
-
-      createProduct(
-        "DC FUSE HOLDER",
-        "dc-fuse-holder",
-        "Fuse holder for compatible DC circuit protection systems.",
-        `The DC Fuse Holder is designed to accommodate a compatible DC fuse link in suitable electrical installations. It supports organized fuse installation and replacement.`,
-        `The DC Fuse Holder provides a mounting and connection arrangement for compatible DC fuse links in electrical protection systems.
-
-It helps keep the fuse securely positioned within the electrical circuit and provides an organized arrangement for inspection and replacement.
-
-In suitable solar photovoltaic applications, fuse holders can be used as part of a DC-side protection assembly.
-
-The selected holder must be compatible with the fuse dimensions, rated voltage, rated current and installation environment.
-
-Correct installation and proper electrical connection are important for maintaining reliable circuit protection and reducing the risk of overheating or connection failure.`,
-        [
-  { name: "Product Type", value: "DC Fuse Holder" },
-  { name: "Fuse Compatibility", value: "As per holder size and fuse type" },
-  { name: "Rated Current", value: "As marked on the holder" },
-  { name: "Rated DC Voltage", value: "As marked on the holder" },
-  { name: "Mounting Type", value: "As per selected model" },
-  { name: "Application", value: "Holds and protects DC fuse links in PV circuits" }
-]
-      ),
-    ],
-  },
-];
+     
+        createProduct(
+  "SPDs",
+  "spds",
+  "Advanced surge protection devices for safeguarding sensitive electrical equipment.",
+  "Protect electrical installations against sudden voltage surges caused by lightning and switching operations. Our SPDs provide an additional layer of protection for residential, commercial and industrial electrical systems.",
+  "Our Surge Protection Devices are designed to limit transient overvoltages and safely divert surge currents away from connected equipment. They help protect sensitive electrical and electronic components while improving the safety and reliability of electrical installations.",
+  [
+    { label: "SPD Type", value: "Type 1 / Type 2 / Type 3" },
+    { label: "Nominal Voltage", value: "230V AC (typical)" },
+    { label: "Maximum Continuous Operating Voltage", value: "275V AC (typical)" },
+    { label: "Nominal Discharge Current (In)", value: "20kA (8/20 μs)" },
+    { label: "Maximum Discharge Current (Imax)", value: "40kA (8/20 μs)" },
+    { label: "Voltage Protection Level", value: "1.5kV (typical)" },
+    { label: "Response Time", value: "Less than 25ns (typical)" },
+    { label: "Mounting", value: "35mm DIN Rail" },
+    { label: "Standard", value: "IEC 61643 Series" },
+  ]
+),
+     
+      
+          createProduct(
+  "Fuses",
+  "fuses",
+  "Reliable overcurrent protection for electrical distribution and industrial applications.",
+  "Explore high-performance electrical fuses designed to interrupt excessive current and protect electrical circuits against overloads and short circuits. Suitable for electrical panels, distribution systems and industrial equipment.",
+  "Our electrical fuses provide dependable circuit protection by interrupting excessive current flow before it causes damage to wiring and connected equipment. Designed for reliable operation, they offer effective protection across various electrical and industrial applications.",
+  [
+    { label: "Rated Current", value: "2A – 1250A (range dependent)" },
+    { label: "Rated Voltage", value: "400V / 500V / 690V AC (model dependent)" },
+    { label: "Fuse Characteristics", value: "gG / aM" },
+    { label: "Breaking Capacity", value: "Up to 80kA (model dependent)" },
+    { label: "Fuse Body", value: "Ceramic" },
+    { label: "Fuse Types", value: "Cylindrical / NH / Blade" },
+    { label: "Application", value: "Overload & Short-Circuit Protection" },
+    { label: "Standard", value: "IEC 60269" },
+  ]
+),
+     
+]}]
 
 export default productCategories;

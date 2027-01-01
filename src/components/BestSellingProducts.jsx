@@ -15,15 +15,6 @@ const products = [
   },
   {
     id: 2,
-    name: "Chemical bag 15 kg",
-    category: "Earthing kits",
-    categorySlug: "earthing-kits",
-    description: "Reliable distribution boxes for solar power protection.",
-    image: "/images/products/bfc-earthing-chemical-bag.webp",
-    slug: "bfc-earthing-chemical-bag",
-  },
-  {
-    id: 3,
     name: "Pure CCA earthing cables",
     category: "Cables & wires",
     categorySlug: "wires-cables",
@@ -32,16 +23,17 @@ const products = [
     slug: "pure-cca-earthing-cables",
   },
   {
-    id: 4,
+    id: 3,
     name: "Premium CCA earthing cables",
     category: "Cables & wires",
     categorySlug: "wires-cables",
-    description: "Strong mounting solutions for solar panels.",
+    description: "Secure connectors for solar installations.",
     image: "/images/products/premium-cca-earthing-cables.webp",
     slug: "premium-cca-earthing-cables",
   },
+
   {
-    id: 5,
+    id: 4,
     name: "Copper AC cables",
     category: "Cables & wires",
     categorySlug: "wires-cables",
@@ -50,7 +42,7 @@ const products = [
     slug: "copper-ac-cables",
   },
   {
-    id: 6,
+    id: 5,
     name: " Solar DC cables",
     category: "Cables & wires",
     categorySlug: "wires-cables",
@@ -59,7 +51,7 @@ const products = [
     slug: "solar-dc-cables",
   },
   {
-    id: 7,
+    id: 6,
     name: "3.6 KW 24V Hybrid Inverter",
     category: "Hybrid inverters",
     categorySlug: "hybrid-inverters",
@@ -68,7 +60,7 @@ const products = [
     slug: "3-6kw-24v-hybrid-inverter",
   },
   {
-    id: 8,
+    id: 7,
     name: "25.6V 100AH LFP battery",
     category: "LFP batteries",
     categorySlug: "lpf-batteries" ,
@@ -77,7 +69,7 @@ const products = [
     slug: "25-6v-100ah-lfp-battery",
   },
   {
-    id: 9,
+    id: 8,
     name: "PVC conduit pipes",
     category: "Mounting connectors",
     categorySlug: "mounting-connectors" ,
@@ -85,17 +77,8 @@ const products = [
     image: "/images/products/polyamide-conduit-pipes.webp",
     slug: "polyamide-conduit-pipes",
   },
-   {
-    id: 10,
-    name: "14 x 1meter CB earthing Rod",
-    category: "Earthing kits",
-    categorySlug: "earthing-kits" ,
-    description: "Durable junction boxes for solar applications.",
-    image: "/images/products/cb-4g-earthing-rod-14mm-1m.webp",
-    slug: "cb-4g-earthing-rod-14mm-1m",
-  },
   {
-    id: 11,
+    id: 9,
     name: "GI mid Clamp",
     category: "Mounting connectors",
     categorySlug: "mounting-connectors" ,
@@ -104,7 +87,7 @@ const products = [
     slug: "gi-mid-end-clamps",
   },
    {
-    id: 12,
+    id: 10,
     name: "GI end Clamp",
     category: "Mounting connectors",
     categorySlug: "mounting-connectors" ,
@@ -112,15 +95,6 @@ const products = [
     image: "/images/products/gi-mid-end-clamps.webp",
     slug: "gi-mid-end-clamps",
   },
-  {
-    id: 13,
-    name: "17 x 1meter CB earthing Rod",
-    category: "Earthing kits",
-    categorySlug: "earthing-kits" ,
-    description: "Durable junction boxes for solar applications.",
-    image: "/images/products/cb-4g-earthing-rod-17mm-1m.webp",
-    slug: "cb-4g-earthing-rod-17mm-1m",
-  }
 
 ];
 

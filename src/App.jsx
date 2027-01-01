@@ -10,6 +10,10 @@ import ScrollToTop from "./components/ScrollToTop.jsx";
 import ProductCategories from "./components/ProductCategories.jsx";
 import BestSellingProducts from "./components/BestSellingProducts.jsx";
 import ProductCategoryPage from "./pages/ProductCategoryPage.jsx";
+import OurMfgUnits from "./pages/OurMfgUnits.jsx";
+import OurVision from "./pages/OurVision.jsx";
+import OurRofcs from "./pages/OurROFCs.jsx";
+import OurTeam from "./pages/OurTeam.jsx";
 
 
 
@@ -22,28 +26,35 @@ function App() {
 
   <Routes>
     <Route path="/" element={
-      <>
-      <Home/>
-      <About/>
-      <ProductCategories/>
-      <BestSellingProducts/>
-      <Contact/> 
-      </>
-  }   />
+                             <>
+                            <Home/>
+                            <About/>
+                            <ProductCategories/>
+                            <BestSellingProducts/>
+                            <Footer/>
+                            </>
+                            }   />
      
      <Route path="/about" element={ <>
-      <About/>
-      <ProductCategories/>
-      <BestSellingProducts/>
-      <Contact/> 
-     </> }/>
-    <Route path="/products" element={ <Products/> } />
-    <Route path="/products/:categorySlug/:productSlug" element={ <ProductDetails/> } /> 
+                                  <About/>
+                                  <ProductCategories/>
+                                  <BestSellingProducts/>
+                                  <About/>
+                                  </> }/>
+          
+    
+
     <Route path="/products/:categorySlug" element={ <ProductCategoryPage/> } />
+    <Route path="/products/:categorySlug/:productSlug" element={ <ProductDetails/> } /> 
     <Route path="/contact" element={ <Contact/> } />
+    <Route path="/about/our-missions" element={<OurVision />}/>
+    <Route path="/about/our-team" element={<OurTeam />}/>
+   <Route  path="/about/our-rofcs" element={<OurRofcs />}/>
+   <Route path="/about/our-mfg-units/:slug" element={ <OurMfgUnits/>} />
   
+
   </Routes>
-    <Footer/>
+    
   </BrowserRouter>
    
   

@@ -1,5 +1,5 @@
 
-
+import { ArrowRight } from "lucide-react";
 import "./About.css";
 
 const About = () => {
@@ -67,18 +67,27 @@ const About = () => {
                     Built around your requirements.
                   </p>
                 </div>
+                
+
               </div>
+              <div className="mt-9">
+  <a
+    href="#products"
+    className="group inline-flex items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#35C76B] to-[#1AAA4A] px-7 py-4 text-sm font-bold tracking-wide text-[#081B2D] shadow-lg shadow-green-500/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-green-500/20"
+  >
+    Explore Product Categories
+
+    <ArrowRight
+      size={18}
+      className="transition-transform duration-300 group-hover:translate-x-1"
+    />
+  </a>
+</div>
 
             </div>
 
-            {/* Button */}
-            <a
-              href="#products"
-              className="inline-flex items-center gap-3 mt-10 bg-[#079A32] hover:bg-[#08b640] text-white px-7 py-4 rounded-lg font-semibold transition-all duration-300"
-            >
-              Explore Our Products
-              <span className="text-xl">→</span>
-            </a>
+             
+          
 
           </div>
 
